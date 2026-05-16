@@ -127,7 +127,7 @@ h1 {
   width: 100%;
   display: block;
   object-fit: cover;
-  max-height: 32rem;
+  max-height: 24rem;
 }
 
 main {
